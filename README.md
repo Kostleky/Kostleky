@@ -2,7 +2,7 @@
 
 **Étudiant Ingénieur Cybersécurité & Objets Connectés — ESILV 4A**
 
-📍 Courbevoie, La Défense &nbsp;|&nbsp; 📧 killian.begu@edu.devinci.fr &nbsp;|&nbsp; 💼 [LinkedIn](VOTRE_LIEN)
+📍 Courbevoie, La Défense &nbsp;|&nbsp; 📧 killian.begu@edu.devinci.fr &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/killian-b%C3%A9gu/)
 
 > 🎯 Recherche stage 4 mois — **14 avril → 7 septembre 2026**
 
