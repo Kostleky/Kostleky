@@ -30,7 +30,8 @@
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kostleky&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kostleky&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
+[![GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Kostleky&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/Kostleky)
+
+[![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Kostleky&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/Kostleky)
 
 </div>
